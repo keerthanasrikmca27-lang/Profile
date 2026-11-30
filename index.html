@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Keerthana Sri K – Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f8ff;--surface:#fff;--ink:#0f1f3d;--muted:#52627f;--line:#dbe4f5;--blue:#1d4ed8;--navy:#0a2463;--sky:#e8efff;--on-navy:#fff;--on-navy-m:#c3d3f5;--todo:#b45309;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--surface:#121c31;--ink:#e8eefc;--muted:#9fb0cf;--line:#22304c;--blue:#6ea0ff;--navy:#0a1a45;--sky:#17264a;--todo:#f5b45a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1220;--surface:#121c31;--ink:#e8eefc;--muted:#9fb0cf;--line:#22304c;--blue:#6ea0ff;--navy:#0a1a45;--sky:#17264a;--todo:#f5b45a;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "Plus Jakarta Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.01em}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+.wrap{max-width:1080px;margin:auto;padding:0 1.25rem}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.75rem;padding-bottom:.75rem}
+.brand{font-weight:800;color:var(--navy);text-decoration:none;white-space:nowrap}
+:root[data-theme="dark"] .brand{color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand{color:var(--ink)}}
+nav{display:flex;gap:1.2rem;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:500}
+nav a:hover{color:var(--blue)}
+.hero{background:var(--navy);color:var(--on-navy)}
+.hero .wrap{display:grid;grid-template-columns:auto 1fr;gap:2.5rem;align-items:center;padding-top:4rem;padding-bottom:3.5rem}
+.avatar{width:170px;height:170px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font-size:3.4rem;font-weight:800;color:#fff;border:5px solid rgba(255,255,255,.35)}
+.hello{color:var(--on-navy-m);margin:0 0 .4rem;font-weight:500}
+.hero h1{font-size:clamp(2.3rem,6vw,3.6rem);font-weight:800}
+.role{font-size:1.35rem;font-weight:700;margin:.5rem 0 1rem;color:#9ec0ff}
+.hero p.lead{max-width:60ch;color:var(--on-navy-m);margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid #fff;color:#fff}
+.btn.pri{background:#fff;color:var(--navy)}
+.stats{background:var(--surface);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-top:1.2rem;padding-bottom:1.2rem;gap:1rem}
+.stat b{display:block;font-size:1.6rem;font-weight:800;color:var(--blue)}
+.stat span{font-size:.88rem;color:var(--muted)}
+section{padding:3.5rem 0 .5rem}
+h2{font-size:1.8rem;font-weight:800;margin-bottom:1.5rem;padding-left:.9rem;border-left:5px solid var(--blue)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.card h3{font-size:1.08rem;font-weight:700}
+.meta{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
+.score{font-size:1.7rem;font-weight:800;color:var(--blue);margin:.7rem 0 0}
+.tl{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--line)}
+.tl li{position:relative;margin-bottom:1rem}
+.tl li::before{content:"";position:absolute;left:calc(-1.6rem - 7px);top:1.45rem;width:12px;height:12px;border-radius:50%;background:var(--blue);border:3px solid var(--bg)}
+.tl .card{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 1rem}
+.tl .score{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+.tag{font-size:.84rem;font-weight:500;padding:.25rem .75rem;border-radius:99px;background:var(--sky);color:var(--blue)}
+.lab{font-size:.84rem;font-weight:700;color:var(--muted);margin:1rem 0 0}
+.lab:first-of-type{margin-top:.8rem}
+.ci{height:100px;border:2px dashed var(--line);border-radius:8px;display:grid;place-items:center;color:var(--muted);font-size:.82rem;margin-bottom:.9rem;background:var(--bg)}
+.todo{color:var(--todo)}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:1.2rem}
+ul.plain{list-style:none;margin:.8rem 0 0;padding:0}
+ul.plain li{margin:.45rem 0}
+footer{margin-top:3.5rem;background:var(--navy);color:var(--on-navy-m);font-size:.9rem}
+footer .wrap{padding-top:1.4rem;padding-bottom:1.4rem}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;text-align:left}.avatar{width:120px;height:120px;font-size:2.4rem}.stats .wrap{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="brand" href="#home">Keerthana Sri K</a>
+<nav aria-label="Sections"><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#internships">Internships</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<div class="hero" id="home"><div class="wrap">
+<div class="avatar" aria-hidden="true">KS</div>
+<div>
+<p class="hello">Hello, I’m</p>
+<h1>Keerthana Sri K</h1>
+<p class="role">Software Developer · MCA final-year student</p>
+<p class="lead">Motivated and dedicated BCA graduate with hands-on internship experience in Python and RPA. I’m looking to join an IT company as a Software Developer, where I can build reliable software and grow with a strong engineering team.</p>
+<div class="btns"><a class="btn pri" href="#contact">Contact me</a><a class="btn" href="#internships">View experience</a></div>
+</div></div></div>
+
+<div class="stats"><div class="wrap">
+<div class="stat"><b>91%</b><span>BCA score</span></div>
+<div class="stat"><b>2</b><span>Internships completed</span></div>
+<div class="stat"><b>5</b><span>Certifications earned</span></div>
+<div class="stat"><b>3</b><span>Core languages: Python, C, SQL</span></div>
+</div></div>
+
+<main class="wrap">
+<section id="about">
+<h2>About</h2>
+<div class="about">
+<div class="card"><p style="margin:0">I’m a final-year MCA student at Jamal Mohamed College with a strong BCA foundation (91%). I enjoy solving problems with code, and I’ve applied Python in a software internship and automated business processes with UiPath in an RPA internship.</p><p style="margin:.9rem 0 0">I’m building towards data and AI work, with the Microsoft Azure AI Fundamentals and Python for Data Science certifications. Clear communication and a calm approach under pressure help me work well in a team.</p></div>
+<div class="card"><h3>Quick facts</h3><ul class="plain"><li><b>Seeking:</b> Software Developer</li><li><b>Degree:</b> MCA (final year)</li><li><b>Languages:</b> English, Tamil</li><li><b>Location:</b> Tiruchirappalli, Tamil Nadu</li></ul></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<ol class="tl">
+<li><div class="card"><div><h3>Jamal Mohamed College</h3><p class="meta">MCA · Final year · CGPA: <span class="todo">add your CGPA</span></p></div><p class="score">Pursuing</p></div></li>
+<li><div class="card"><div><h3>Cauvery College for Women (Autonomous)</h3><p class="meta">BCA</p></div><p class="score">91%</p></div></li>
+<li><div class="card"><div><h3>Cauvery Global Senior Secondary School</h3><p class="meta">HSC</p></div><p class="score">78%</p></div></li>
+<li><div class="card"><div><h3>Cauvery Global Senior Secondary School</h3><p class="meta">SSLC</p></div><p class="score">80%</p></div></li>
+</ol>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="row">
+<div class="card"><h3>Technical skills</h3>
+<p class="lab">Programming</p><div class="tags" style="margin-top:.4rem"><span class="tag">Python</span><span class="tag">C</span></div>
+<p class="lab">Database</p><div class="tags" style="margin-top:.4rem"><span class="tag">MySQL</span></div>
+<p class="lab">Tools and platforms</p><div class="tags" style="margin-top:.4rem"><span class="tag">UiPath Studio (RPA)</span><span class="tag">Microsoft Azure AI</span><span class="tag">MS Office</span></div></div>
+<div class="card"><h3>Soft skills</h3>
+<div class="tags"><span class="tag">Good communication</span><span class="tag">Works well under pressure</span><span class="tag">Professional etiquette</span><span class="tag">Team collaboration</span></div>
+<p class="lab">Languages</p><div class="tags" style="margin-top:.4rem"><span class="tag">English</span><span class="tag">Tamil</span></div></div>
+</div>
+</section>
+
+<section id="certifications">
+<h2>Certifications</h2>
+<div class="grid">
+<article class="card"><div class="ci">Certificate image</div><h3>Azure AI Fundamentals</h3><p class="meta">Issued by Microsoft · <span class="todo">add date</span></p><div class="tags"><span class="tag">Azure</span><span class="tag">AI basics</span></div></article>
+<article class="card"><div class="ci">Certificate image</div><h3>Python for Data Science</h3><p class="meta">Issued by Swayam · <span class="todo">add date</span></p><div class="tags"><span class="tag">Python</span><span class="tag">Data science</span></div></article>
+<article class="card"><div class="ci">Certificate image</div><h3>Automation Explorer Training</h3><p class="meta">Issued by UiPath Academy · <span class="todo">add date</span></p><div class="tags"><span class="tag">RPA</span><span class="tag">UiPath</span></div></article>
+<article class="card"><div class="ci">Certificate image</div><h3>Soft Skill Development</h3><p class="meta">Issued by Swayam · <span class="todo">add date</span></p><div class="tags"><span class="tag">Communication</span></div></article>
+<article class="card"><div class="ci">Certificate image</div><h3>Body Language: Key to Professional Success</h3><p class="meta">Issued by Swayam · <span class="todo">add date</span></p><div class="tags"><span class="tag">Professional skills</span></div></article>
+</div>
+</section>
+
+<section id="internships">
+<h2>Internships</h2>
+<div class="row">
+<article class="card"><h3>Extazee Software Solutions</h3><p class="meta">Python internship</p><p class="lab">Skills gained</p><div class="tags" style="margin-top:.4rem"><span class="tag">Python</span><span class="tag">Programming</span></div><p class="lab">Certificate</p><p class="meta todo">Add link or image</p></article>
+<article class="card"><h3>Skywin Academy</h3><p class="meta">RPA internship using UiPath Studio</p><p class="lab">Skills gained</p><div class="tags" style="margin-top:.4rem"><span class="tag">RPA</span><span class="tag">UiPath Studio</span><span class="tag">Process automation</span></div><p class="lab">Certificate</p><p class="meta todo">Add link or image</p></article>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="row">
+<div class="card"><h3>Let’s connect</h3><ul class="plain"><li>Email: <a href="mailto:srikeerthana112@gmail.com">srikeerthana112@gmail.com</a></li><li>Phone: <a href="tel:+919003863389">9003863389</a></li><li>Ponnagar, Tiruchirappalli – 620001</li></ul></div>
+<div class="card"><h3>Links</h3><ul class="plain"><li><a href="#contact">LinkedIn</a> <span class="todo">· add your profile URL</span></li><li><a href="#contact">GitHub</a> <span class="todo">· add your profile URL</span></li></ul></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Keerthana Sri K · Software Developer</div></footer>
+</body>
+</html>
