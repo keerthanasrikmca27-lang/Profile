@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Keerthana Sri K – HR and Management Professional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#274245;--sap:#dfd6ae;--bg:#f7f4e6;--surface:#fffdf5;--ink:#1b2f31;--muted:#566a67;--line:#e0d9b8;--head:#274245;--chip:#efe9cc;--todo:#8a5300;--on-dark:#dfd6ae;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#142325;--surface:#1b3033;--ink:#ece6c8;--muted:#a9b5ac;--line:#2f4a4d;--head:#dfd6ae;--chip:#253f42;--todo:#f0b45c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#142325;--surface:#1b3033;--ink:#ece6c8;--muted:#a9b5ac;--line:#2f4a4d;--head:#dfd6ae;--chip:#253f42;--todo:#f0b45c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "DM Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--dark);z-index:30}
+h1,h2,h3{margin:0;line-height:1.1;font-family:"Playfair Display",Georgia,serif;font-weight:500}
+a{color:var(--head);text-underline-offset:3px}
+:focus-visible{outline:3px solid #e8a317;outline-offset:2px}
+.wrap{max-width:1080px;margin:auto;padding:0 1.25rem}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--dark)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.8rem;padding-bottom:.8rem}
+.brand{font:600 1.15rem "Playfair Display",serif;color:var(--on-dark);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:1.2rem;overflow-x:auto;white-space:nowrap}
+nav a{color:#c9d3c8;text-decoration:none;font-size:.92rem;font-weight:500}
+nav a:hover{color:var(--on-dark)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;min-height:500px}
+.hl{background:var(--dark);color:var(--on-dark);padding:4rem 2.5rem 3.5rem max(1.25rem,calc((100vw - 1080px)/2 + 1.25rem));display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#b8c4b6;margin:0 0 1.2rem}
+.hl h1{font-size:clamp(3rem,8vw,5.6rem);letter-spacing:-.02em}
+.role{font-size:1.2rem;font-weight:700;margin:1.1rem 0 .8rem}
+.lead{max-width:54ch;color:#d3dccd;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.7rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--sap);color:var(--sap)}
+.btn.pri{background:var(--sap);color:var(--dark)}
+.hr{background:var(--sap);color:var(--dark);padding:3rem 2rem;display:flex;flex-direction:column;justify-content:flex-end;gap:1.5rem}
+.hr .big{font:500 clamp(2rem,4vw,3rem)/1.05 "Playfair Display",serif}
+.hr ul{list-style:none;margin:0;padding:0;border-top:1px solid rgba(39,66,69,.4)}
+.hr li{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid rgba(39,66,69,.4);font-weight:500}
+.hr li b{font-weight:700;text-align:right}
+section{padding:4rem 0 .5rem}
+h2{font-size:2.2rem;color:var(--head);margin-bottom:1.5rem}
+h2::after{content:"";display:block;width:56px;height:4px;background:var(--dark);margin-top:.7rem}
+:root[data-theme="dark"] h2::after{background:var(--sap)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2::after{background:var(--sap)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.4rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.card h3{font-size:1.25rem;color:var(--head)}
+.meta{margin:.35rem 0 0;color:var(--muted);font-size:.93rem}
+.score{font:500 2rem "Playfair Display",serif;color:var(--head);margin:.6rem 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+.tag{font-size:.84rem;font-weight:500;padding:.25rem .75rem;border-radius:99px;background:var(--chip);color:var(--ink);border:1px solid var(--line)}
+.lab{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--muted);margin:1.1rem 0 0}
+.lab+.tags{margin-top:.4rem}
+.tl{margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--dark)}
+:root[data-theme="dark"] .tl{border-color:var(--sap)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tl{border-color:var(--sap)}}
+.tl li{position:relative;margin-bottom:1rem}
+.tl li::before{content:"";position:absolute;left:calc(-1.6rem - 7px);top:1.7rem;width:12px;height:12px;border-radius:50%;background:var(--head);border:3px solid var(--bg)}
+.tl .card{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 1rem}
+.tl .score{margin:0}
+.todo{color:var(--todo)}
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:1rem}
+.about p{margin:0 0 .9rem}
+ul.plain{list-style:none;margin:.9rem 0 0;padding:0}
+ul.plain li{margin:.5rem 0}
+footer{margin-top:4rem;background:var(--dark);color:#c9d3c8}
+footer .wrap{padding-top:1.5rem;padding-bottom:1.5rem}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.hl{padding:3rem 1.25rem 2.5rem}.hr{padding:2rem 1.25rem}.about{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="brand" href="#home">Keerthana Sri K</a>
+<nav aria-label="Sections"><a href="#home">Home</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#internships">Internships</a></nav>
+</div></header>
+
+<div class="hero" id="home">
+<div class="hl">
+<p class="eyebrow">Portfolio · 2026</p>
+<h1>Keerthana Sri K</h1>
+<p class="role">HR and Management Professional · MCA final-year student</p>
+<p class="lead">A motivated and dedicated postgraduate with strong communication skills, HR recruitment and analytics training, and a technology background. I’m seeking an HR or Manager role in the banking sector where I can support people, process and performance.</p>
+<div class="btns"><a class="btn pri" href="#contact">Contact me</a><a class="btn" href="#skills">View skills</a></div>
+</div>
+<div class="hr">
+<p class="big">People, process, performance.</p>
+<ul>
+<li><span>Seeking</span><b>HR or Manager role</b></li>
+<li><span>Sector</span><b>Banking</b></li>
+<li><span>Degree</span><b>MCA, final year</b></li>
+<li><span>BCA</span><b>91%</b></li>
+</ul>
+</div>
+</div>
+
+<main class="wrap">
+<section id="about">
+<h2>About</h2>
+<div class="about">
+<div class="card"><p>I’m a final-year MCA student at Jamal Mohamed College, built on a BCA foundation with 91%. Alongside my technical studies, I’ve trained in HR recruitment and completed an HR Analytics course, and I enjoy work that involves people and clear communication.</p><p style="margin:0">Two internships in Python and RPA gave me practical exposure to process automation and structured, accurate work. These are strengths I want to bring to banking, where HR and management roles depend on reliable processes, sound data and professional conduct.</p></div>
+<div class="card"><h3>At a glance</h3><ul class="plain"><li><b>Seeking:</b> HR or Manager role</li><li><b>Sector:</b> Banking</li><li><b>Strengths:</b> Communication, HR analytics, process automation</li><li><b>Languages:</b> English, Tamil</li><li><b>Based in:</b> Tiruchirappalli</li></ul></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="row">
+<div class="card"><h3>Get in touch</h3><ul class="plain"><li>Email: <a href="mailto:keerthanasrikmca27@gmail.com">keerthanasrikmca27@gmail.com</a></li><li>Phone: <a href="tel:+919003863389">9003863389</a></li><li>Ponnagar, Tiruchirappalli – 620001</li></ul></div>
+<div class="card"><h3>Links</h3><ul class="plain"><li><a href="https://www.linkedin.com/in/keerthana-sri-55570a39b" target="_blank" rel="noopener noreferrer">LinkedIn: keerthana-sri</a></li></ul></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<ol class="tl">
+<li><div class="card"><div><h3>Jamal Mohamed College</h3><p class="meta">MCA · Final year · CGPA: 9.1 (up to 2nd semester)</p></div><p class="score">Pursuing</p></div></li>
+<li><div class="card"><div><h3>Cauvery College for Women (Autonomous)</h3><p class="meta">BCA</p></div><p class="score">91%</p></div></li>
+<li><div class="card"><div><h3>Cauvery Global Senior Secondary School</h3><p class="meta">HSC</p></div><p class="score">78%</p></div></li>
+<li><div class="card"><div><h3>Cauvery Global Senior Secondary School</h3><p class="meta">SSLC</p></div><p class="score">80%</p></div></li>
+</ol>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="row">
+<div class="card"><h3>Technical skills</h3>
+<p class="lab">Human resources</p><div class="tags"><span class="tag">HR recruitment</span><span class="tag">HR analytics</span></div>
+<p class="lab">Data and databases</p><div class="tags"><span class="tag">MySQL</span><span class="tag">Python</span><span class="tag">MS Office</span></div>
+<p class="lab">Technology</p><div class="tags"><span class="tag">UiPath Studio (RPA)</span><span class="tag">Microsoft Azure AI</span><span class="tag">C</span></div></div>
+<div class="card"><h3>Soft skills</h3>
+<div class="tags"><span class="tag">Good communication</span><span class="tag">Works well under pressure</span><span class="tag">Professional etiquette</span><span class="tag">Body language awareness</span></div>
+<p class="lab">Languages</p><div class="tags"><span class="tag">English</span><span class="tag">Tamil</span></div></div>
+</div>
+</section>
+
+<section id="certifications">
+<h2>Certifications</h2>
+<div class="grid">
+<article class="card"><h3>HR Analytics Course</h3><p class="meta">Issued by Simplilearn · 28 November 2026</p><p class="lab">Skills</p><div class="tags"><span class="tag">HR analytics</span><span class="tag">Data analysis</span></div></article>
+<article class="card"><h3>Soft Skill Development</h3><p class="meta">Issued by Swayam</p><p class="lab">Skills</p><div class="tags"><span class="tag">Communication</span><span class="tag">Interpersonal skills</span></div></article>
+<article class="card"><h3>Body Language: Key to Professional Success</h3><p class="meta">Issued by Swayam</p><p class="lab">Skills</p><div class="tags"><span class="tag">Professional presence</span><span class="tag">Non-verbal communication</span></div></article>
+<article class="card"><h3>Python for Data Science</h3><p class="meta">Issued by Swayam</p><p class="lab">Skills</p><div class="tags"><span class="tag">Python</span><span class="tag">Data science</span></div></article>
+<article class="card"><h3>Azure AI Fundamentals</h3><p class="meta">Issued by Microsoft · 11 August 2026</p><p class="lab">Skills</p><div class="tags"><span class="tag">Azure</span><span class="tag">AI basics</span></div></article>
+<article class="card"><h3>Automation Explorer Training</h3><p class="meta">Issued by UiPath Academy · 30 August 2026</p><p class="lab">Skills</p><div class="tags"><span class="tag">RPA</span><span class="tag">Process automation</span></div></article>
+</div>
+</section>
+
+<section id="internships">
+<h2>Internships</h2>
+<div class="row">
+<article class="card"><h3>Extazee Software Solutions</h3><p class="meta">Python internship</p><p class="lab">Skills gained</p><div class="tags"><span class="tag">Python</span><span class="tag">Problem solving</span></div></article>
+<article class="card"><h3>Skywin Academy</h3><p class="meta">RPA internship using UiPath Studio</p><p class="lab">Skills gained</p><div class="tags"><span class="tag">RPA</span><span class="tag">UiPath Studio</span><span class="tag">Process automation</span></div></article>
+</div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Keerthana Sri K · HR and Management Professional</div></footer>
+</body>
+</html>
